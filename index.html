@@ -11,6 +11,7 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
         }
         .gradient-bg {
             background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -29,7 +30,6 @@
                 <a href="#servicios" class="hidden md:inline-block text-gray-600 hover:text-blue-600">Soluciones</a>
                 <a href="#nosotros" class="hidden md:inline-block text-gray-600 hover:text-blue-600">Nosotros</a>
                 <a href="#contacto" class="hidden md:inline-block text-gray-600 hover:text-blue-600">Contacto</a>
-                <!-- Enlace a LinkedIn en el Header -->
                 <a href="https://www.linkedin.com/in/vchacon/" target="_blank" class="text-gray-500 hover:text-blue-600" aria-label="LinkedIn">
                     <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                         <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
@@ -50,31 +50,23 @@
 
     <!-- Servicios Section -->
     <section id="servicios" class="py-20 bg-white">
+        <!-- Contenido de servicios sin cambios -->
         <div class="container mx-auto px-6">
             <h2 class="text-3xl font-bold text-center mb-2">Nuestro Portafolio de Soluciones</h2>
             <p class="text-center text-gray-600 mb-12">Fortalecemos los pilares de tu empresa a través de la gestión de activos clave.</p>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Servicio 1: Activos Relacionales -->
                 <div class="bg-gray-100 p-8 rounded-lg shadow-lg text-center">
-                    <div class="mb-4">
-                        <svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
-                    </div>
+                    <div class="mb-4"><svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg></div>
                     <h3 class="text-xl font-bold mb-2">Gestión de Activos Relacionales</h3>
                     <p class="text-gray-600">Creamos puentes de negocio y mercado. Optimizamos la experiencia y percepción de tus clientes a través de Marketing Digital, Customer Insights y análisis de datos en tiempo real.</p>
                 </div>
-                <!-- Servicio 2: Activos Estructurales -->
                 <div class="bg-gray-100 p-8 rounded-lg shadow-lg text-center">
-                    <div class="mb-4">
-                        <svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg>
-                    </div>
+                    <div class="mb-4"><svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path></svg></div>
                     <h3 class="text-xl font-bold mb-2">Mejora de Activos Estructurales</h3>
                     <p class="text-gray-600">Diseñamos y operamos soluciones empresariales. Implementamos Robótica (RPA), Inteligencia Artificial y automatización de procesos para una gestión integrada y eficiente de tus servicios.</p>
                 </div>
-                <!-- Servicio 3: Activos Organizacionales -->
                 <div class="bg-gray-100 p-8 rounded-lg shadow-lg text-center">
-                    <div class="mb-4">
-                        <svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M15 21v-2a6 6 0 00-12 0v2"></path></svg>
-                    </div>
+                    <div class="mb-4"><svg class="w-16 h-16 mx-auto text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M15 21v-2a6 6 0 00-12 0v2"></path></svg></div>
                     <h3 class="text-xl font-bold mb-2">Desarrollo de Activos Organizacionales</h3>
                     <p class="text-gray-600">Potenciamos el talento y la gobernanza. Ofrecemos asesoría en diseño organizacional, gestión del cambio y habilitación de la fuerza laboral para una cultura digital y ágil.</p>
                 </div>
@@ -84,6 +76,7 @@
 
     <!-- Nosotros Section -->
     <section id="nosotros" class="py-20 bg-gray-50">
+        <!-- Contenido de nosotros sin cambios -->
         <div class="container mx-auto px-6 text-center">
             <h2 class="text-3xl font-bold mb-4">Sobre Nosotros</h2>
             <p class="text-lg text-gray-600 max-w-3xl mx-auto">
@@ -94,31 +87,37 @@
 
     <!-- Contacto Section -->
     <section id="contacto" class="py-20 bg-white">
+        <!-- Contenido de contacto sin cambios -->
         <div class="container mx-auto px-6 text-center">
             <h2 class="text-3xl font-bold mb-4">Ponte en Contacto</h2>
             <p class="text-lg text-gray-600 mb-8">¿Listo para evolucionar? Contáctanos para una consulta.</p>
             <div class="space-y-4">
-                <p class="flex items-center justify-center">
-                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg>
-                    <a href="mailto:agent.intel.sac@gmail.com" class="text-blue-600">agent.intel.sac@gmail.com</a>
-                </p>
-                <p class="flex items-center justify-center">
-                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>
-                    +51 962 711 999
-                </p>
-                 <!-- Enlace a LinkedIn en la sección de contacto -->
-                <p class="flex items-center justify-center">
-                    <svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                    </svg>
-                    <a href="https://www.linkedin.com/in/vchacon/" target="_blank" class="text-blue-600">Síguenos en LinkedIn</a>
-                </p>
+                <p class="flex items-center justify-center"><svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path></svg><a href="mailto:agent.intel.sac@gmail.com" class="text-blue-600">agent.intel.sac@gmail.com</a></p>
+                <p class="flex items-center justify-center"><svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20"><path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"></path></svg>+51 962 711 999</p>
+                <p class="flex items-center justify-center"><svg class="w-6 h-6 mr-2" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg><a href="https://www.linkedin.com/in/vchacon/" target="_blank" class="text-blue-600">Síguenos en LinkedIn</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVA SECCIÓN: Eliminación de Datos -->
+    <section id="eliminacion-datos" class="py-20 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-4">Solicitud de Eliminación de Datos</h2>
+            <p class="text-lg text-gray-600 max-w-3xl mx-auto text-center">
+                En cumplimiento con las políticas de privacidad, ofrecemos un procedimiento claro para solicitar la eliminación de tus datos. Si deseas que eliminemos la información asociada a tu interacción con nuestros servicios a través de las plataformas de Meta, por favor, sigue estos pasos:
+            </p>
+            <div class="mt-8 text-center bg-white p-6 rounded-lg shadow-md max-w-xl mx-auto">
+                <h3 class="text-xl font-semibold">Procedimiento de Solicitud</h3>
+                <p class="mt-2 text-gray-700">Envía un correo electrónico a nuestra dirección de contacto con el asunto "Solicitud de Eliminación de Datos".</p>
+                <p class="mt-4 font-bold text-lg"><a href="mailto:agent.intel.sac@gmail.com" class="text-blue-600">agent.intel.sac@gmail.com</a></p>
+                <p class="mt-2 text-sm text-gray-500">Procesaremos tu solicitud en un plazo de 30 días hábiles.</p>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="bg-gray-800 text-white py-8">
+        <!-- Contenido del footer sin cambios -->
         <div class="container mx-auto px-6 text-center">
             <p>&copy; 2025 Agent Intel Company S.A.C. Todos los derechos reservados.</p>
             <p class="text-sm text-gray-400 mt-2">RUC: [Tu número de RUC]</p>
